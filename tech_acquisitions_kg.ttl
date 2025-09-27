@@ -1,0 +1,19 @@
+@prefix ex: <http://example.org/kg/> .
+@prefix schema1: <http://schema.org/> .
+
+ex:article_4cf51ce9372dff8ff7f44f098eab1c1d7569af7a a schema1:Article ;
+    schema1:headline """Two bombs explode in Algerian capital near government and U.N. buildings .
+Algeria blames group linked to al Qaeda .
+Official death toll is 26, but some sources say as high as 76 .
+U.N. officials say five of its staff killed and 14 missing .""" .
+
+ex:article_56d7d67bb0fc32ee71cc006b915244776d883661 a schema1:Article ;
+    schema1:headline """Navarrette: Opponents see Hispanic immigrants as weakening U.S. identity .
+One town demanded all library books be in English, Navarrette says .
+Hispanics the latest to find themselves at center of culture war .""" .
+
+ex:article_82a0e1f034174079179821b052f33df76c781b47 a schema1:Article ;
+    schema1:headline """Thousands of teens attend Christian rallies each year .
+Many of the rallies attempt to offer an alternative to secular popular culture .
+Opponents say these impose conservative values on vulnerable teenagers .""" .
+
